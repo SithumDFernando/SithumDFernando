@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I’m Sithum Fernando 👋
 
-<!--
-**SithumDFernando/SithumDFernando** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a second-year undergraduate in the Department of Computer Science and Engineering, Faculty of Engineering, University of Moratuwa. I like building products and systems that solve real problems for people.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+
+![Python, TypeScript, JavaScript, HTML, CSS, Bash, and PowerShell](https://skillicons.dev/icons?i=py,ts,js,html,css,bash,powershell&perline=7)
+
+**Web & mobile**
+
+![React, Next.js, Vite, Tailwind CSS, and Three.js](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="48" height="48">
+<img src="https://cdn.simpleicons.org/expo/8491A8" alt="Expo" title="Expo" width="42" height="42">
+
+**Backend & databases**
+
+![Node.js, Express, FastAPI, Flask, PostgreSQL, Supabase, MongoDB, Redis, and Prisma](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,postgres,supabase,mongodb,redis,prisma&perline=5)
+
+**Data & machine learning**
+
+![PyTorch and scikit-learn](https://skillicons.dev/icons?i=pytorch,sklearn)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="48" height="48">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="48" height="48">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="48" height="48">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="48" height="48">
+
+**DevOps & deployment**
+
+![Git, GitHub Actions, Docker, Azure, and Vercel](https://skillicons.dev/icons?i=git,githubactions,docker,azure,vercel)
