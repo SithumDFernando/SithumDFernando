@@ -29,3 +29,24 @@ I’m a second-year undergraduate in the Department of Computer Science and Engi
 **DevOps & deployment**
 
 ![Git, GitHub Actions, Docker, Azure, and Vercel](https://skillicons.dev/icons?i=git,githubactions,docker,azure,vercel)
+
+## GitHub activity
+
+![Profile views](https://komarev.com/ghpvc/?username=SithumDFernando&label=Profile+views&color=2563eb&style=flat-square)
+![GitHub followers](https://img.shields.io/github/followers/SithumDFernando?style=flat-square&label=Followers&color=2563eb)
+![Stars earned](https://img.shields.io/github/stars/SithumDFernando?style=flat-square&label=Stars%20earned&color=2563eb)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SithumDFernando/SithumDFernando/output/snake-dark.svg">
+  <img alt="An animated snake winding through my GitHub contribution graph" src="https://raw.githubusercontent.com/SithumDFernando/SithumDFernando/output/snake.svg">
+</picture>
+
+```text
+      .----------------------.
+      | > ./solve.sh         |
+      |   still building_    |
+      '----------------------'
+              |______|
+   o  o  o  o      o      o  o
+   o  o  o  o--o--o@      o  o
+```
